@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    container_name: portfolio-backend
+    restart: always
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:8081:8080"
+    networks:
+      - app_network
+
+networks:
+  app_network:
+    name: portfolio_network
+    driver: bridge

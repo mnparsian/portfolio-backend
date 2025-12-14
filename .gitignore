@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/resources/**/target/
+*.log
+
+# IDEA
+.idea/
+*.iml
